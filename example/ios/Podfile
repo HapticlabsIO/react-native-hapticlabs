@@ -33,5 +33,16 @@ target 'HapticlabsExample' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
+
+    # Xcode 27's clang rejects fmt 11.0.2's consteval format strings ("call to consteval function
+    # ... is not a constant expression") in React Native 0.81. fmt's base.h sets FMT_USE_CONSTEVAL
+    # unconditionally, so a compiler flag can't switch it off: patch the header. Safe to run
+    # again on an already patched file.
+    fmt_base_header = File.join(installer.sandbox.root.to_s, 'fmt', 'include', 'fmt', 'base.h')
+    if File.exist?(fmt_base_header)
+      original = File.read(fmt_base_header)
+      patched = original.gsub(/^(\s*#\s*define FMT_USE_CONSTEVAL) 1\b/, '\\1 0')
+      File.write(fmt_base_header, patched) unless patched == original
+    end
   end
 end
