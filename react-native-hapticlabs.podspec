@@ -19,7 +19,5 @@ Pod::Spec.new do |s|
     "DEFINES_MODULE" => "YES"
   }
 
-  s.dependency "HapticlabsPlayer", "~> 0.2.2"
-
   install_modules_dependencies(s)
 end

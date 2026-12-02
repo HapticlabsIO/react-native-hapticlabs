@@ -1,8 +1,7 @@
 import Foundation
-import HapticlabsPlayer
 import React
 
-/// Forwards the module's iOS calls to the HapticlabsPlayer pod, turning its callbacks into promises.
+/// Forwards the module's iOS calls to `HapticlabsPlayer`, turning its callbacks into promises.
 @objc
 public class HapticlabsImpl: NSObject {
   private let player = HapticlabsPlayer()
