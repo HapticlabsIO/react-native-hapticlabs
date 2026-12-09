@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vibration-effect>
+  <repeating-effect>
+    <preamble>
+      <primitive-effect name="click" />
+    </preamble>
+    <repeating>
+      <waveform-entry amplitude="0" durationMs="300" />
+      <waveform-entry amplitude="255" durationMs="70" />
+      <waveform-entry amplitude="0" durationMs="130" />
+      <waveform-entry amplitude="140" durationMs="70" />
+      <waveform-entry amplitude="0" durationMs="330" />
+    </repeating>
+  </repeating-effect>
+</vibration-effect>

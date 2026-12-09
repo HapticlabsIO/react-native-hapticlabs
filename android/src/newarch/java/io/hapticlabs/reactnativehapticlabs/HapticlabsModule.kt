@@ -1,13 +1,9 @@
 package io.hapticlabs.reactnativehapticlabs
 
-import android.content.ContextWrapper
 import com.facebook.react.bridge.Arguments
 import com.facebook.react.bridge.Promise
 import com.facebook.react.bridge.ReactApplicationContext
-import com.facebook.react.bridge.ReadableMap
 import com.facebook.react.bridge.WritableMap
-import io.hapticlabs.reactnativehapticlabs.HapticlabsModuleImpl
-import io.hapticlabs.reactnativehapticlabs.NativeHapticlabsSpec
 
 class HapticlabsModule(private val reactContext: ReactApplicationContext) :
   NativeHapticlabsSpec(reactContext) {
@@ -19,6 +15,72 @@ class HapticlabsModule(private val reactContext: ReactApplicationContext) :
 
   override fun getName(): String {
     return implementation.getName()
+  }
+
+  override fun play(
+    playbackId: Double,
+    format: String,
+    path: String,
+    hapticSupportLevel: Double,
+    seek: Double,
+    amplitudeScale: Double,
+    frequencyOffset: Double,
+    durationScale: Double,
+    accuratePulses: Boolean,
+    audioVolume: Double,
+    videoViewId: Double,
+    loop: Boolean,
+    promise: Promise
+  ) {
+    implementation.play(
+      playbackId,
+      format,
+      path,
+      hapticSupportLevel,
+      seek,
+      amplitudeScale,
+      frequencyOffset,
+      durationScale,
+      accuratePulses,
+      audioVolume,
+      videoViewId,
+      loop,
+      promise
+    )
+  }
+
+  override fun playVideo(
+    playbackId: Double,
+    videoViewId: Double,
+    seek: Double,
+    loop: Boolean,
+    promise: Promise
+  ) {
+    implementation.playVideo(playbackId, videoViewId, seek, loop, promise)
+  }
+
+  override fun abortPlayback(playbackId: Double) {
+    implementation.abortPlayback(playbackId)
+  }
+
+  override fun preload(format: String, path: String, hapticSupportLevel: Double, promise: Promise) {
+    implementation.preload(format, path, hapticSupportLevel, promise)
+  }
+
+  override fun unload(format: String, path: String, hapticSupportLevel: Double) {
+    implementation.unload(format, path, hapticSupportLevel)
+  }
+
+  override fun unloadAll(format: String) {
+    implementation.unloadAll(format)
+  }
+
+  override fun clearCache() {
+    implementation.clearCache()
+  }
+
+  override fun getMetadata(format: String, path: String, promise: Promise) {
+    implementation.getMetadata(format, path, promise)
   }
 
   override fun playAndroidHaptics(directoryPath: String, promise: Promise) {
@@ -61,11 +123,6 @@ class HapticlabsModule(private val reactContext: ReactApplicationContext) :
     implementation.playPredefinedAndroidVibration(name)
   }
 
-  override fun playAHAP(path: String, promise: Promise) {
-    // Not meaningful on Android
-    promise.resolve(null)
-  }
-
   override fun isAudioMuted(promise: Promise) {
     // Not meaningful on Android
     promise.resolve(false)
@@ -83,7 +140,6 @@ class HapticlabsModule(private val reactContext: ReactApplicationContext) :
   override fun setHapticsMute(mute: Boolean) {
     // Not meaningful on Android
   }
-
 
   companion object {
     const val NAME = "Hapticlabs"

@@ -1,6 +1,5 @@
 package io.hapticlabs.reactnativehapticlabs
 
-
 import com.facebook.react.bridge.Promise
 import com.facebook.react.bridge.ReactApplicationContext
 import com.facebook.react.bridge.ReactContextBaseJavaModule
@@ -16,6 +15,80 @@ class HapticlabsModule(private val reactContext: ReactApplicationContext) :
 
   override fun getName(): String {
     return implementation.getName()
+  }
+
+  @ReactMethod
+  fun play(
+    playbackId: Double,
+    format: String,
+    path: String,
+    hapticSupportLevel: Double,
+    seek: Double,
+    amplitudeScale: Double,
+    frequencyOffset: Double,
+    durationScale: Double,
+    accuratePulses: Boolean,
+    audioVolume: Double,
+    videoViewId: Double,
+    loop: Boolean,
+    promise: Promise
+  ) {
+    implementation.play(
+      playbackId,
+      format,
+      path,
+      hapticSupportLevel,
+      seek,
+      amplitudeScale,
+      frequencyOffset,
+      durationScale,
+      accuratePulses,
+      audioVolume,
+      videoViewId,
+      loop,
+      promise
+    )
+  }
+
+  @ReactMethod
+  fun playVideo(
+    playbackId: Double,
+    videoViewId: Double,
+    seek: Double,
+    loop: Boolean,
+    promise: Promise
+  ) {
+    implementation.playVideo(playbackId, videoViewId, seek, loop, promise)
+  }
+
+  @ReactMethod
+  fun abortPlayback(playbackId: Double) {
+    implementation.abortPlayback(playbackId)
+  }
+
+  @ReactMethod
+  fun preload(format: String, path: String, hapticSupportLevel: Double, promise: Promise) {
+    implementation.preload(format, path, hapticSupportLevel, promise)
+  }
+
+  @ReactMethod
+  fun unload(format: String, path: String, hapticSupportLevel: Double) {
+    implementation.unload(format, path, hapticSupportLevel)
+  }
+
+  @ReactMethod
+  fun unloadAll(format: String) {
+    implementation.unloadAll(format)
+  }
+
+  @ReactMethod
+  fun clearCache() {
+    implementation.clearCache()
+  }
+
+  @ReactMethod
+  fun getMetadata(format: String, path: String, promise: Promise) {
+    implementation.getMetadata(format, path, promise)
   }
 
   @ReactMethod
