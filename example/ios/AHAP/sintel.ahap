@@ -1,0 +1,379 @@
+{
+  "Version": 1.0,
+  "Metadata": {
+    "Project": "Sintel",
+    "Description": "The haptics of sintel.xml, played along with the video sintel.mp4"
+  },
+  "Pattern": [
+    {
+      "Event": {
+        "Time": 0.0,
+        "EventType": "AudioCustom",
+        "EventWaveformPath": "sintel.mp4",
+        "EventParameters": [
+          {
+            "ParameterID": "AudioVolume",
+            "ParameterValue": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "Event": {
+        "Time": 0.0,
+        "EventType": "HapticContinuous",
+        "EventDuration": 6.0,
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1.0
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0.467
+          }
+        ]
+      }
+    },
+    {
+      "Event": {
+        "Time": 0.58,
+        "EventType": "HapticTransient",
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1.0
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "Event": {
+        "Time": 5.25,
+        "EventType": "HapticTransient",
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1.0
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0.0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0.0,
+            "ParameterValue": 0.0
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.0
+          },
+          {
+            "Time": 0.2,
+            "ParameterValue": 0.108
+          },
+          {
+            "Time": 0.3,
+            "ParameterValue": 0.153
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 0.113
+          },
+          {
+            "Time": 0.5,
+            "ParameterValue": 0.118
+          },
+          {
+            "Time": 0.58,
+            "ParameterValue": 0.199
+          },
+          {
+            "Time": 0.66,
+            "ParameterValue": 0.341
+          },
+          {
+            "Time": 0.7,
+            "ParameterValue": 0.423
+          },
+          {
+            "Time": 0.8,
+            "ParameterValue": 0.341
+          },
+          {
+            "Time": 0.9,
+            "ParameterValue": 0.269
+          },
+          {
+            "Time": 1.0,
+            "ParameterValue": 0.286
+          },
+          {
+            "Time": 1.1,
+            "ParameterValue": 0.227
+          },
+          {
+            "Time": 1.2,
+            "ParameterValue": 0.199
+          },
+          {
+            "Time": 1.3,
+            "ParameterValue": 0.243
+          },
+          {
+            "Time": 1.4,
+            "ParameterValue": 0.347
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 1.4,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0.0,
+            "ParameterValue": 0.347
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.422
+          },
+          {
+            "Time": 0.2,
+            "ParameterValue": 0.405
+          },
+          {
+            "Time": 0.3,
+            "ParameterValue": 0.423
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 0.44
+          },
+          {
+            "Time": 0.5,
+            "ParameterValue": 0.421
+          },
+          {
+            "Time": 0.6,
+            "ParameterValue": 0.399
+          },
+          {
+            "Time": 0.7,
+            "ParameterValue": 0.41
+          },
+          {
+            "Time": 0.8,
+            "ParameterValue": 0.408
+          },
+          {
+            "Time": 0.9,
+            "ParameterValue": 0.448
+          },
+          {
+            "Time": 1.0,
+            "ParameterValue": 0.437
+          },
+          {
+            "Time": 1.1,
+            "ParameterValue": 0.425
+          },
+          {
+            "Time": 1.2,
+            "ParameterValue": 0.436
+          },
+          {
+            "Time": 1.3,
+            "ParameterValue": 0.435
+          },
+          {
+            "Time": 1.4,
+            "ParameterValue": 0.429
+          },
+          {
+            "Time": 1.5,
+            "ParameterValue": 0.48
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 2.9,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0.0,
+            "ParameterValue": 0.48
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.453
+          },
+          {
+            "Time": 0.2,
+            "ParameterValue": 0.462
+          },
+          {
+            "Time": 0.3,
+            "ParameterValue": 0.446
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 0.449
+          },
+          {
+            "Time": 0.5,
+            "ParameterValue": 0.428
+          },
+          {
+            "Time": 0.6,
+            "ParameterValue": 0.451
+          },
+          {
+            "Time": 0.7,
+            "ParameterValue": 0.414
+          },
+          {
+            "Time": 0.8,
+            "ParameterValue": 0.431
+          },
+          {
+            "Time": 0.9,
+            "ParameterValue": 0.446
+          },
+          {
+            "Time": 1.0,
+            "ParameterValue": 0.409
+          },
+          {
+            "Time": 1.1,
+            "ParameterValue": 0.411
+          },
+          {
+            "Time": 1.2,
+            "ParameterValue": 0.427
+          },
+          {
+            "Time": 1.3,
+            "ParameterValue": 0.397
+          },
+          {
+            "Time": 1.4,
+            "ParameterValue": 0.421
+          },
+          {
+            "Time": 1.5,
+            "ParameterValue": 0.45
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 4.4,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0.0,
+            "ParameterValue": 0.45
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.431
+          },
+          {
+            "Time": 0.2,
+            "ParameterValue": 0.428
+          },
+          {
+            "Time": 0.3,
+            "ParameterValue": 0.393
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 0.385
+          },
+          {
+            "Time": 0.5,
+            "ParameterValue": 0.381
+          },
+          {
+            "Time": 0.6,
+            "ParameterValue": 0.395
+          },
+          {
+            "Time": 0.7,
+            "ParameterValue": 0.489
+          },
+          {
+            "Time": 0.8,
+            "ParameterValue": 0.444
+          },
+          {
+            "Time": 0.85,
+            "ParameterValue": 0.443
+          },
+          {
+            "Time": 0.93,
+            "ParameterValue": 0.44
+          },
+          {
+            "Time": 1.0,
+            "ParameterValue": 0.435
+          },
+          {
+            "Time": 1.1,
+            "ParameterValue": 0.463
+          },
+          {
+            "Time": 1.2,
+            "ParameterValue": 0.419
+          },
+          {
+            "Time": 1.3,
+            "ParameterValue": 0.37
+          },
+          {
+            "Time": 1.4,
+            "ParameterValue": 0.246
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 5.8,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0.0,
+            "ParameterValue": 0.246
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.095
+          },
+          {
+            "Time": 0.2,
+            "ParameterValue": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

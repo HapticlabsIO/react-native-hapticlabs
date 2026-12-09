@@ -26,6 +26,12 @@ def isNewArchitectureEnabled() {
   return rootProject.hasProperty("newArchEnabled") && rootProject.getProperty("newArchEnabled") == "true"
 }
 
+// Video views need Media3 ExoPlayer, which adds about 1 MB to apps that shrink their code with R8
+// and 5 MB to those that don't. So apps include them with Hapticlabs_video=true
+def isVideoEnabled() {
+  return (findProperty("Hapticlabs_video") ?: "false").toString().toBoolean()
+}
+
 apply plugin: "com.android.library"
 apply plugin: "kotlin-android"
 
@@ -61,6 +67,7 @@ android {
         } else {
             java.srcDirs += ['src/oldarch']
         }
+        java.srcDirs += [isVideoEnabled() ? 'src/video' : 'src/novideo']
       }
     }
   }
@@ -109,6 +116,11 @@ dependencies {
   implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
   implementation 'com.google.code.gson:gson:2.13.2'
   implementation "io.hapticlabs:hapticlabsplayer:1.0.0"
+  implementation "io.hapticlabs:ahapplayer:0.1.3"
+  implementation "io.hapticlabs:xmlplayer:0.1.3"
+  if (isVideoEnabled()) {
+    implementation "io.hapticlabs:haptics-engine-video:0.1.3"
+  }
 }
 
 if (isNewArchitectureEnabled()) {

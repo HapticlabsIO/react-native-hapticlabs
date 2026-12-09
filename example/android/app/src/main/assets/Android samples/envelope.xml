@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vibration-effect>
+  <waveform-envelope-effect initialFrequencyHz="60">
+    <control-point amplitude="1" frequencyHz="150" durationMs="1500" />
+    <control-point amplitude="0.6" frequencyHz="250" durationMs="1000" />
+    <control-point amplitude="0" frequencyHz="60" durationMs="500" />
+  </waveform-envelope-effect>
+</vibration-effect>
