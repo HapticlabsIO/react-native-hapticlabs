@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "Metadata": {
+    "Project": "Sample tracks",
+    "Created": "11 December 2026",
+    "Description": "A Hapticlabs Track converted to an AHAP file.\nPROJECT_NAME=Sample tracks\nTRACK_NAME=Ramp + click\nTOTAL_DURATION=0.229\nAUDIO_FILES=[]\nAHAP_FILES=[]"
+  },
+  "Pattern": [
+    {
+      "Event": {
+        "EventType": "HapticContinuous",
+        "Time": 0,
+        "EventDuration": 0.1,
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0
+          }
+        ]
+      }
+    },
+    {
+      "Event": {
+        "EventType": "HapticContinuous",
+        "Time": 0.129,
+        "EventDuration": 0.1,
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.00475,
+            "ParameterValue": 0.0532997634851606
+          },
+          {
+            "Time": 0.013458333333333334,
+            "ParameterValue": 0.12753490501258868
+          },
+          {
+            "Time": 0.0265,
+            "ParameterValue": 0.2272831311512932
+          },
+          {
+            "Time": 0.044520833333333336,
+            "ParameterValue": 0.3453727016098268
+          },
+          {
+            "Time": 0.06845833333333333,
+            "ParameterValue": 0.47266346227206835
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.6
+          },
+          {
+            "Time": 0.129,
+            "ParameterValue": 1
+          },
+          {
+            "Time": 0.229,
+            "ParameterValue": 1
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.3852417781920505
+          },
+          {
+            "Time": 0.00475,
+            "ParameterValue": 0.3852417781920505
+          },
+          {
+            "Time": 0.013458333333333334,
+            "ParameterValue": 0.3852417781920505
+          },
+          {
+            "Time": 0.0265,
+            "ParameterValue": 0.3852417781920505
+          },
+          {
+            "Time": 0.044520833333333336,
+            "ParameterValue": 0.3852417781920505
+          },
+          {
+            "Time": 0.06845833333333333,
+            "ParameterValue": 0.3852417781920505
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.3852417781920505
+          },
+          {
+            "Time": 0.129,
+            "ParameterValue": 0
+          },
+          {
+            "Time": 0.229,
+            "ParameterValue": 0
+          }
+        ]
+      }
+    }
+  ]
+}

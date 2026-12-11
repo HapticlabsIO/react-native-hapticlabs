@@ -62,6 +62,7 @@ import {
   type HapticMetadata,
   type PlatformPaths,
 } from 'react-native-hapticlabs';
+import { presetFolders, presetPath } from './presets';
 
 /**
  * The AHAP files play on both platforms: on iOS from the app's resources, on
@@ -369,6 +370,25 @@ export default function App() {
           }
         />
       </Section>
+      <Section title="Presets of Hapticlabs Studio">
+        {Object.entries(presetFolders).map(([folder, names]) => (
+          <View key={folder} style={styles.presets}>
+            <Text style={styles.presetFolder}>{folder}</Text>
+            {names.map((name) => (
+              <Button
+                key={name}
+                title={name}
+                onPress={() =>
+                  run(async () => {
+                    await playAHAP(presetPath(folder, name));
+                    return `${name} played`;
+                  })
+                }
+              />
+            ))}
+          </View>
+        ))}
+      </Section>
       <Section title="Video">
         {/*
          * Shows the video and plays the AHAP file along with it, with the
@@ -663,6 +683,18 @@ const styles = StyleSheet.create({
     alignSelf: 'stretch',
     alignItems: 'center',
     marginVertical: 8,
+  },
+  presets: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'center',
+    gap: 8,
+    marginHorizontal: 16,
+    marginBottom: 8,
+  },
+  presetFolder: {
+    width: '100%',
+    textAlign: 'center',
   },
   video: {
     alignSelf: 'stretch',
