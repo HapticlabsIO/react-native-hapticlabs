@@ -10,6 +10,35 @@ npm install react-native-hapticlabs
 
 On Android, the app has to compile with SDK 36 or later and Kotlin 2.1 or later.
 
+### Expo
+
+The package works with Expo SDK 54 or later. It has native code, so it needs a [development build](https://docs.expo.dev/develop/development-builds/introduction/) and doesn't run in Expo Go.
+
+```sh
+npx expo install react-native-hapticlabs
+```
+
+Its config plugin bundles your haptic files with the app. Put them in a folder of your project, together with the audio and video they link, and name that folder in `app.json`:
+
+```json
+{
+  "expo": {
+    "plugins": [
+      ["react-native-hapticlabs", { "haptics": "./haptics", "video": true }]
+    ]
+  }
+}
+```
+
+- **haptics**: The folder to bundle, relative to the project's root. Its files play on both platforms by paths that start with the folder's name, like `playAHAP('haptics/Button.ahap')`.
+- **video**: Whether the Android app includes the [video view](#video), which adds to its size as described below. On iOS it's always included.
+
+Both are optional. The files are bundled when Expo generates the native projects, so run `npx expo prebuild` again after you change the files or the options.
+
+### Without Expo
+
+Put your haptic files into `android/app/src/main/assets/` on Android, and add them to the app target in Xcode on iOS, a folder of them as a folder reference so that it keeps its paths. Include the video view on Android with `Hapticlabs_video=true` in `android/gradle.properties`.
+
 ## Usage
 
 Play AHAP files, Apple's Core Haptics patterns, on both platforms. On iOS they play from the app's resources, on Android from its assets:
@@ -89,7 +118,7 @@ import { HapticVideoView } from 'react-native-hapticlabs';
 />;
 ```
 
-On Android, include the video view with `Hapticlabs_video=true` in `android/gradle.properties`. It plays videos with [Media3 ExoPlayer](https://developer.android.com/media/media3/exoplayer), which adds about 1 MB to apps that shrink their code with R8, and about 5 MB to those that don't, so apps without video leave it out. On iOS it's always included as the size difference is negligible.
+On Android, include the video view with `Hapticlabs_video=true` in `android/gradle.properties`, or in Expo apps with the config plugin's `video` option. It plays videos with [Media3 ExoPlayer](https://developer.android.com/media/media3/exoplayer), which adds about 1 MB to apps that shrink their code with R8, and about 5 MB to those that don't, so apps without video leave it out. On iOS it's always included as the size difference is negligible.
 
 For more information on these file formats, please consult our [documentation](https://docs.hapticlabs.io/mobile).
 
