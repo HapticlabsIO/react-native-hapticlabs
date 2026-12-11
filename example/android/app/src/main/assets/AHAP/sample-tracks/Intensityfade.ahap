@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "Metadata": {
+    "Project": "Sample tracks",
+    "Created": "11 December 2026",
+    "Description": "A Hapticlabs Track converted to an AHAP file.\nPROJECT_NAME=Sample tracks\nTRACK_NAME=Intensity fade\nTOTAL_DURATION=0.4\nAUDIO_FILES=[]\nAHAP_FILES=[]"
+  },
+  "Pattern": [
+    {
+      "Event": {
+        "EventType": "HapticContinuous",
+        "Time": 0,
+        "EventDuration": 0.4,
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.008479166666666666,
+            "ParameterValue": 0.0750133516441596
+          },
+          {
+            "Time": 0.025270833333333333,
+            "ParameterValue": 0.19589532310978866
+          },
+          {
+            "Time": 0.051104166666666666,
+            "ParameterValue": 0.36314946211947813
+          },
+          {
+            "Time": 0.08720833333333333,
+            "ParameterValue": 0.5635004196231022
+          },
+          {
+            "Time": 0.1356875,
+            "ParameterValue": 0.7814755474174105
+          },
+          {
+            "Time": 0.2,
+            "ParameterValue": 1
+          },
+          {
+            "Time": 0.24252083333333335,
+            "ParameterValue": 0.7000381475547417
+          },
+          {
+            "Time": 0.2816458333333333,
+            "ParameterValue": 0.4750591287098497
+          },
+          {
+            "Time": 0.3166458333333333,
+            "ParameterValue": 0.3079118028534371
+          },
+          {
+            "Time": 0.3467291666666667,
+            "ParameterValue": 0.18583962767986573
+          },
+          {
+            "Time": 0.371125,
+            "ParameterValue": 0.09948882276646066
+          },
+          {
+            "Time": 0.38908333333333334,
+            "ParameterValue": 0.042328526741435876
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 0.009994659342336155
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.008479166666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.025270833333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.051104166666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08720833333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1356875,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.2,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.24252083333333335,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.2816458333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.3166458333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.3467291666666667,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.371125,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.38908333333333334,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    }
+  ]
+}

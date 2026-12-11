@@ -1,0 +1,1723 @@
+{
+  "Version": 1,
+  "Metadata": {
+    "Project": "Mobile presets",
+    "Created": "11 December 2026",
+    "Description": "A Hapticlabs Track converted to an AHAP file.\nPROJECT_NAME=Mobile presets\nTRACK_NAME=RocketLaunch\nTOTAL_DURATION=1.952\nAUDIO_FILES=[]\nAHAP_FILES=[]"
+  },
+  "Pattern": [
+    {
+      "Event": {
+        "EventType": "HapticContinuous",
+        "Time": 0,
+        "EventDuration": 1.952,
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.005125,
+            "ParameterValue": 0.01487754634927901
+          },
+          {
+            "Time": 0.010708333333333334,
+            "ParameterValue": 0.021377889677271687
+          },
+          {
+            "Time": 0.016666666666666666,
+            "ParameterValue": 0.03002975509269856
+          },
+          {
+            "Time": 0.02291666666666667,
+            "ParameterValue": 0.041458762493324176
+          },
+          {
+            "Time": 0.029416666666666667,
+            "ParameterValue": 0.05662623025864042
+          },
+          {
+            "Time": 0.036104166666666666,
+            "ParameterValue": 0.07667658503089952
+          },
+          {
+            "Time": 0.0429375,
+            "ParameterValue": 0.1031509880216678
+          },
+          {
+            "Time": 0.049875,
+            "ParameterValue": 0.13809414816510263
+          },
+          {
+            "Time": 0.05689583333333333,
+            "ParameterValue": 0.18417639429312582
+          },
+          {
+            "Time": 0.064,
+            "ParameterValue": 0.2451819638361181
+          },
+          {
+            "Time": 0.071125,
+            "ParameterValue": 0.3253528648813611
+          },
+          {
+            "Time": 0.0783125,
+            "ParameterValue": 0.43150988021667813
+          },
+          {
+            "Time": 0.08552083333333332,
+            "ParameterValue": 0.5714808880750744
+          },
+          {
+            "Time": 0.09275,
+            "ParameterValue": 0.7561455710688945
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 1
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0.1,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 1
+          },
+          {
+            "Time": 0.01206249999999999,
+            "ParameterValue": 0.7545738918135347
+          },
+          {
+            "Time": 0.023854166666666662,
+            "ParameterValue": 0.5655909056229496
+          },
+          {
+            "Time": 0.03529166666666664,
+            "ParameterValue": 0.42030975814450294
+          },
+          {
+            "Time": 0.04629166666666665,
+            "ParameterValue": 0.30867475394827193
+          },
+          {
+            "Time": 0.056749999999999995,
+            "ParameterValue": 0.2230563820859083
+          },
+          {
+            "Time": 0.06654166666666664,
+            "ParameterValue": 0.15761043717097734
+          },
+          {
+            "Time": 0.07552083333333334,
+            "ParameterValue": 0.10786602578774701
+          },
+          {
+            "Time": 0.08352083333333335,
+            "ParameterValue": 0.07049668116273747
+          },
+          {
+            "Time": 0.09037499999999998,
+            "ParameterValue": 0.04289311055161364
+          },
+          {
+            "Time": 0.09591666666666665,
+            "ParameterValue": 0.023178454261081866
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.11027083333333335,
+            "ParameterValue": 0.013397421225299458
+          },
+          {
+            "Time": 0.1206875,
+            "ParameterValue": 0.017883573662928205
+          },
+          {
+            "Time": 0.13122916666666665,
+            "ParameterValue": 0.023804074158846417
+          },
+          {
+            "Time": 0.14185416666666664,
+            "ParameterValue": 0.03158617532616159
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0.24185416666666665,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.03158617532616159
+          },
+          {
+            "Time": 0.010687500000000016,
+            "ParameterValue": 0.04187075608453498
+          },
+          {
+            "Time": 0.02141666666666664,
+            "ParameterValue": 0.05539024948500801
+          },
+          {
+            "Time": 0.032187500000000036,
+            "ParameterValue": 0.07321278706034944
+          },
+          {
+            "Time": 0.04300000000000004,
+            "ParameterValue": 0.09674219882505532
+          },
+          {
+            "Time": 0.053833333333333344,
+            "ParameterValue": 0.12774853131914243
+          },
+          {
+            "Time": 0.06466666666666665,
+            "ParameterValue": 0.1685511558709087
+          },
+          {
+            "Time": 0.07552083333333337,
+            "ParameterValue": 0.22235446707866025
+          },
+          {
+            "Time": 0.08639583333333334,
+            "ParameterValue": 0.293339436942092
+          },
+          {
+            "Time": 0.09727083333333336,
+            "ParameterValue": 0.3868467231250477
+          },
+          {
+            "Time": 0.10814583333333333,
+            "ParameterValue": 0.5100022888532845
+          },
+          {
+            "Time": 0.12077083333333333,
+            "ParameterValue": 0.38097199969481954
+          },
+          {
+            "Time": 0.1331041666666667,
+            "ParameterValue": 0.2827649347676814
+          },
+          {
+            "Time": 0.14508333333333334,
+            "ParameterValue": 0.20798046845197224
+          },
+          {
+            "Time": 0.15662500000000001,
+            "ParameterValue": 0.15103379873350117
+          },
+          {
+            "Time": 0.16756250000000006,
+            "ParameterValue": 0.10795757991912719
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0.4094166666666667,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.10795757991912719
+          },
+          {
+            "Time": 0.010229166666666623,
+            "ParameterValue": 0.07534905012588693
+          },
+          {
+            "Time": 0.01960416666666659,
+            "ParameterValue": 0.05079728389410239
+          },
+          {
+            "Time": 0.027895833333333286,
+            "ParameterValue": 0.032608529793240255
+          },
+          {
+            "Time": 0.034958333333333313,
+            "ParameterValue": 0.01931792172121767
+          },
+          {
+            "Time": 0.040583333333333305,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.04847916666666663,
+            "ParameterValue": 0.014145113298237583
+          },
+          {
+            "Time": 0.056854166666666595,
+            "ParameterValue": 0.0196078431372549
+          },
+          {
+            "Time": 0.06560416666666663,
+            "ParameterValue": 0.026794842450598915
+          },
+          {
+            "Time": 0.0746666666666666,
+            "ParameterValue": 0.036240177004654005
+          },
+          {
+            "Time": 0.0839583333333333,
+            "ParameterValue": 0.0486305027847715
+          },
+          {
+            "Time": 0.09345833333333325,
+            "ParameterValue": 0.06491187914854658
+          },
+          {
+            "Time": 0.10308333333333325,
+            "ParameterValue": 0.08621347371633478
+          },
+          {
+            "Time": 0.11283333333333329,
+            "ParameterValue": 0.11418326085297932
+          },
+          {
+            "Time": 0.12264583333333329,
+            "ParameterValue": 0.15077439536125734
+          },
+          {
+            "Time": 0.1325416666666666,
+            "ParameterValue": 0.19879453727016097
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0.5419583333333333,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.19879453727016097
+          },
+          {
+            "Time": 0.009958333333333291,
+            "ParameterValue": 0.2618295567254139
+          },
+          {
+            "Time": 0.019937500000000052,
+            "ParameterValue": 0.34430457007705806
+          },
+          {
+            "Time": 0.02995833333333331,
+            "ParameterValue": 0.4525368123903258
+          },
+          {
+            "Time": 0.03997916666666668,
+            "ParameterValue": 0.5940642404821851
+          },
+          {
+            "Time": 0.05004166666666665,
+            "ParameterValue": 0.779995422293431
+          },
+          {
+            "Time": 0.08404166666666668,
+            "ParameterValue": 0.779995422293431
+          },
+          {
+            "Time": 0.0970833333333333,
+            "ParameterValue": 0.5755397878995956
+          },
+          {
+            "Time": 0.10979166666666673,
+            "ParameterValue": 0.42156099794003205
+          },
+          {
+            "Time": 0.12210416666666668,
+            "ParameterValue": 0.3054245822842756
+          },
+          {
+            "Time": 0.13387500000000008,
+            "ParameterValue": 0.21817349507896544
+          },
+          {
+            "Time": 0.14497916666666666,
+            "ParameterValue": 0.1527122911421378
+          },
+          {
+            "Time": 0.15525,
+            "ParameterValue": 0.10383764400701916
+          },
+          {
+            "Time": 0.1645000000000001,
+            "ParameterValue": 0.06762798504615854
+          },
+          {
+            "Time": 0.17252083333333335,
+            "ParameterValue": 0.04122987716487373
+          },
+          {
+            "Time": 0.17910416666666673,
+            "ParameterValue": 0.022507057297627222
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0.7210625,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.022507057297627222
+          },
+          {
+            "Time": 0.004937499999999928,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.011249999999999982,
+            "ParameterValue": 0.026749065384908826
+          },
+          {
+            "Time": 0.02022916666666663,
+            "ParameterValue": 0.05305561913481346
+          },
+          {
+            "Time": 0.03156249999999994,
+            "ParameterValue": 0.09094377050431067
+          },
+          {
+            "Time": 0.04497916666666657,
+            "ParameterValue": 0.1436331731136034
+          },
+          {
+            "Time": 0.060104166666666625,
+            "ParameterValue": 0.21510643167772947
+          },
+          {
+            "Time": 0.0766458333333333,
+            "ParameterValue": 0.31113145647364004
+          },
+          {
+            "Time": 0.09433333333333327,
+            "ParameterValue": 0.43933775844968337
+          },
+          {
+            "Time": 0.11293749999999991,
+            "ParameterValue": 0.6099946593423362
+          },
+          {
+            "Time": 0.15493749999999995,
+            "ParameterValue": 0.6099946593423362
+          },
+          {
+            "Time": 0.16774999999999995,
+            "ParameterValue": 0.45314717326619364
+          },
+          {
+            "Time": 0.1802499999999999,
+            "ParameterValue": 0.3343404287785153
+          },
+          {
+            "Time": 0.19237499999999996,
+            "ParameterValue": 0.244281681544213
+          },
+          {
+            "Time": 0.20399999999999996,
+            "ParameterValue": 0.1761959258411536
+          },
+          {
+            "Time": 0.21502083333333333,
+            "ParameterValue": 0.12474250400549325
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0.9360833333333334,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.12474250400549325
+          },
+          {
+            "Time": 0.010249999999999981,
+            "ParameterValue": 0.08607614251926451
+          },
+          {
+            "Time": 0.019562500000000038,
+            "ParameterValue": 0.05719081406881819
+          },
+          {
+            "Time": 0.02774999999999994,
+            "ParameterValue": 0.035873960479133285
+          },
+          {
+            "Time": 0.03460416666666666,
+            "ParameterValue": 0.020523384451056687
+          },
+          {
+            "Time": 0.0399166666666666,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.04497916666666657,
+            "ParameterValue": 0.020965896086060882
+          },
+          {
+            "Time": 0.05160416666666667,
+            "ParameterValue": 0.03689631494621195
+          },
+          {
+            "Time": 0.05960416666666657,
+            "ParameterValue": 0.0588540474555581
+          },
+          {
+            "Time": 0.06879166666666658,
+            "ParameterValue": 0.0882887006942855
+          },
+          {
+            "Time": 0.07899999999999996,
+            "ParameterValue": 0.12724498359655145
+          },
+          {
+            "Time": 0.09004166666666658,
+            "ParameterValue": 0.178286411841001
+          },
+          {
+            "Time": 0.10177083333333337,
+            "ParameterValue": 0.24484626535439077
+          },
+          {
+            "Time": 0.11406249999999996,
+            "ParameterValue": 0.33144121461814297
+          },
+          {
+            "Time": 0.12681249999999977,
+            "ParameterValue": 0.44399176012817576
+          },
+          {
+            "Time": 0.1399166666666667,
+            "ParameterValue": 0.5900053406576639
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 1.076,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.5900053406576639
+          },
+          {
+            "Time": 0.020916666666666694,
+            "ParameterValue": 0.42229343099107347
+          },
+          {
+            "Time": 0.0401458333333331,
+            "ParameterValue": 0.29362935835812926
+          },
+          {
+            "Time": 0.05739583333333309,
+            "ParameterValue": 0.1956969558251316
+          },
+          {
+            "Time": 0.0723125,
+            "ParameterValue": 0.12245365072098878
+          },
+          {
+            "Time": 0.08458333333333323,
+            "ParameterValue": 0.06913862821393149
+          },
+          {
+            "Time": 0.09389583333333329,
+            "ParameterValue": 0.032440680552376595
+          },
+          {
+            "Time": 0.09999999999999987,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.10789583333333308,
+            "ParameterValue": 0.014145113298237583
+          },
+          {
+            "Time": 0.1162708333333331,
+            "ParameterValue": 0.0196078431372549
+          },
+          {
+            "Time": 0.12502083333333314,
+            "ParameterValue": 0.026794842450598915
+          },
+          {
+            "Time": 0.1340833333333331,
+            "ParameterValue": 0.036240177004654005
+          },
+          {
+            "Time": 0.14337500000000003,
+            "ParameterValue": 0.0486305027847715
+          },
+          {
+            "Time": 0.15287499999999987,
+            "ParameterValue": 0.06491187914854658
+          },
+          {
+            "Time": 0.16249999999999987,
+            "ParameterValue": 0.08621347371633478
+          },
+          {
+            "Time": 0.17225000000000001,
+            "ParameterValue": 0.11418326085297932
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 1.24825,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.11418326085297932
+          },
+          {
+            "Time": 0.009812500000000002,
+            "ParameterValue": 0.15077439536125734
+          },
+          {
+            "Time": 0.019708333333333217,
+            "ParameterValue": 0.19879453727016097
+          },
+          {
+            "Time": 0.02966666666666673,
+            "ParameterValue": 0.2618295567254139
+          },
+          {
+            "Time": 0.03964583333333316,
+            "ParameterValue": 0.34430457007705806
+          },
+          {
+            "Time": 0.04966666666666675,
+            "ParameterValue": 0.4525368123903258
+          },
+          {
+            "Time": 0.05968749999999989,
+            "ParameterValue": 0.5940642404821851
+          },
+          {
+            "Time": 0.06974999999999998,
+            "ParameterValue": 0.779995422293431
+          },
+          {
+            "Time": 0.10375000000000001,
+            "ParameterValue": 0.779995422293431
+          },
+          {
+            "Time": 0.11679166666666663,
+            "ParameterValue": 0.5755397878995956
+          },
+          {
+            "Time": 0.12949999999999995,
+            "ParameterValue": 0.42156099794003205
+          },
+          {
+            "Time": 0.1418124999999999,
+            "ParameterValue": 0.3054245822842756
+          },
+          {
+            "Time": 0.15358333333333318,
+            "ParameterValue": 0.21817349507896544
+          },
+          {
+            "Time": 0.16468749999999988,
+            "ParameterValue": 0.1527122911421378
+          },
+          {
+            "Time": 0.1749583333333331,
+            "ParameterValue": 0.10383764400701916
+          },
+          {
+            "Time": 0.18420833333333309,
+            "ParameterValue": 0.06762798504615854
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 1.4324583333333332,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.06762798504615854
+          },
+          {
+            "Time": 0.008020833333333588,
+            "ParameterValue": 0.04122987716487373
+          },
+          {
+            "Time": 0.014604166666666751,
+            "ParameterValue": 0.022507057297627222
+          },
+          {
+            "Time": 0.01954166666666679,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.02675000000000005,
+            "ParameterValue": 0.02639810788128481
+          },
+          {
+            "Time": 0.03704166666666686,
+            "ParameterValue": 0.05181963836118105
+          },
+          {
+            "Time": 0.0501250000000002,
+            "ParameterValue": 0.0878461890592813
+          },
+          {
+            "Time": 0.06568750000000012,
+            "ParameterValue": 0.13685816739147022
+          },
+          {
+            "Time": 0.08339583333333356,
+            "ParameterValue": 0.20201419089036393
+          },
+          {
+            "Time": 0.10291666666666677,
+            "ParameterValue": 0.28749523155565726
+          },
+          {
+            "Time": 0.12395833333333361,
+            "ParameterValue": 0.3988403143358511
+          },
+          {
+            "Time": 0.14625,
+            "ParameterValue": 0.5432822156099794
+          },
+          {
+            "Time": 0.16954166666666692,
+            "ParameterValue": 0.7300068665598535
+          },
+          {
+            "Time": 0.18252083333333347,
+            "ParameterValue": 0.5396200503547722
+          },
+          {
+            "Time": 0.19518750000000007,
+            "ParameterValue": 0.39588006408789195
+          },
+          {
+            "Time": 0.20743750000000016,
+            "ParameterValue": 0.28754100862134735
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 1.6398958333333333,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.28754100862134735
+          },
+          {
+            "Time": 0.011729166666666568,
+            "ParameterValue": 0.2059510185397116
+          },
+          {
+            "Time": 0.022812499999999902,
+            "ParameterValue": 0.1445792324711986
+          },
+          {
+            "Time": 0.03308333333333335,
+            "ParameterValue": 0.09866483558403906
+          },
+          {
+            "Time": 0.04235416666666669,
+            "ParameterValue": 0.06459143968871596
+          },
+          {
+            "Time": 0.050416666666666776,
+            "ParameterValue": 0.039673456931410694
+          },
+          {
+            "Time": 0.057062500000000016,
+            "ParameterValue": 0.02195773250934615
+          },
+          {
+            "Time": 0.06210416666666663,
+            "ParameterValue": 0.009994659342336155
+          },
+          {
+            "Time": 0.06931249999999989,
+            "ParameterValue": 0.02639810788128481
+          },
+          {
+            "Time": 0.0796041666666667,
+            "ParameterValue": 0.05181963836118105
+          },
+          {
+            "Time": 0.09268750000000003,
+            "ParameterValue": 0.0878461890592813
+          },
+          {
+            "Time": 0.10824999999999996,
+            "ParameterValue": 0.13685816739147022
+          },
+          {
+            "Time": 0.1259583333333334,
+            "ParameterValue": 0.20201419089036393
+          },
+          {
+            "Time": 0.1454791666666666,
+            "ParameterValue": 0.28749523155565726
+          },
+          {
+            "Time": 0.16652083333333345,
+            "ParameterValue": 0.3988403143358511
+          },
+          {
+            "Time": 0.18881249999999983,
+            "ParameterValue": 0.5432822156099794
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 1.8287083333333332,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.5432822156099794
+          },
+          {
+            "Time": 0.023291666666666933,
+            "ParameterValue": 0.7300068665598535
+          },
+          {
+            "Time": 0.036270833333333474,
+            "ParameterValue": 0.5396200503547722
+          },
+          {
+            "Time": 0.04893750000000008,
+            "ParameterValue": 0.39588006408789195
+          },
+          {
+            "Time": 0.06118750000000017,
+            "ParameterValue": 0.28754100862134735
+          },
+          {
+            "Time": 0.07291666666666674,
+            "ParameterValue": 0.2059510185397116
+          },
+          {
+            "Time": 0.08400000000000007,
+            "ParameterValue": 0.1445792324711986
+          },
+          {
+            "Time": 0.09427083333333353,
+            "ParameterValue": 0.09866483558403906
+          },
+          {
+            "Time": 0.10354166666666687,
+            "ParameterValue": 0.06459143968871596
+          },
+          {
+            "Time": 0.11160416666666695,
+            "ParameterValue": 0.039673456931410694
+          },
+          {
+            "Time": 0.11825000000000019,
+            "ParameterValue": 0.02195773250934615
+          },
+          {
+            "Time": 0.1232916666666668,
+            "ParameterValue": 0.009994659342336155
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.005125,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.010708333333333334,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.016666666666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.02291666666666667,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.029416666666666667,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.036104166666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0429375,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.049875,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.05689583333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.064,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.071125,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0783125,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08552083333333332,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09275,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0.1,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.01206249999999999,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.023854166666666662,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.03529166666666664,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04629166666666665,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.056749999999999995,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06654166666666664,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.07552083333333334,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08352083333333335,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09037499999999998,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09591666666666665,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.11027083333333335,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1206875,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.13122916666666665,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.14185416666666664,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0.24185416666666665,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.010687500000000016,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.02141666666666664,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.032187500000000036,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04300000000000004,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.053833333333333344,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06466666666666665,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.07552083333333337,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08639583333333334,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09727083333333336,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10814583333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.12077083333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1331041666666667,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.14508333333333334,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.15662500000000001,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.16756250000000006,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0.4094166666666667,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.010229166666666623,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.01960416666666659,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.027895833333333286,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.034958333333333313,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.040583333333333305,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04847916666666663,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.056854166666666595,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06560416666666663,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0746666666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0839583333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09345833333333325,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10308333333333325,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.11283333333333329,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.12264583333333329,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1325416666666666,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0.5419583333333333,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.009958333333333291,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.019937500000000052,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.02995833333333331,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.03997916666666668,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.05004166666666665,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08404166666666668,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0970833333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10979166666666673,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.12210416666666668,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.13387500000000008,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.14497916666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.15525,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1645000000000001,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.17252083333333335,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.17910416666666673,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0.7210625,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.004937499999999928,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.011249999999999982,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.02022916666666663,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.03156249999999994,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04497916666666657,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.060104166666666625,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0766458333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09433333333333327,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.11293749999999991,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.15493749999999995,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.16774999999999995,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1802499999999999,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.19237499999999996,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.20399999999999996,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.21502083333333333,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0.9360833333333334,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.010249999999999981,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.019562500000000038,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.02774999999999994,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.03460416666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0399166666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04497916666666657,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.05160416666666667,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.05960416666666657,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06879166666666658,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.07899999999999996,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09004166666666658,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10177083333333337,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.11406249999999996,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.12681249999999977,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1399166666666667,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 1.076,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.020916666666666694,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0401458333333331,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.05739583333333309,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0723125,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08458333333333323,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09389583333333329,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09999999999999987,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10789583333333308,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1162708333333331,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.12502083333333314,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1340833333333331,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.14337500000000003,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.15287499999999987,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.16249999999999987,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.17225000000000001,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 1.24825,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.009812500000000002,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.019708333333333217,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.02966666666666673,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.03964583333333316,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04966666666666675,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.05968749999999989,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06974999999999998,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10375000000000001,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.11679166666666663,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.12949999999999995,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1418124999999999,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.15358333333333318,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.16468749999999988,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1749583333333331,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.18420833333333309,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 1.4324583333333332,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.008020833333333588,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.014604166666666751,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.01954166666666679,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.02675000000000005,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.03704166666666686,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0501250000000002,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06568750000000012,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08339583333333356,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10291666666666677,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.12395833333333361,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.14625,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.16954166666666692,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.18252083333333347,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.19518750000000007,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.20743750000000016,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 1.6398958333333333,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.011729166666666568,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.022812499999999902,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.03308333333333335,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04235416666666669,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.050416666666666776,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.057062500000000016,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06210416666666663,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06931249999999989,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.0796041666666667,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09268750000000003,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10824999999999996,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1259583333333334,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1454791666666666,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.16652083333333345,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.18881249999999983,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 1.8287083333333332,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.023291666666666933,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.036270833333333474,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.04893750000000008,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.06118750000000017,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.07291666666666674,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.08400000000000007,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.09427083333333353,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.10354166666666687,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.11160416666666695,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.11825000000000019,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1232916666666668,
+            "ParameterValue": 0.0033976803607769306
+          }
+        ]
+      }
+    }
+  ]
+}

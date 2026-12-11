@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "Metadata": {
+    "Project": "Sample tracks",
+    "Created": "11 December 2026",
+    "Description": "A Hapticlabs Track converted to an AHAP file.\nPROJECT_NAME=Sample tracks\nTRACK_NAME=Frequency fade\nTOTAL_DURATION=0.4\nAUDIO_FILES=[]\nAHAP_FILES=[]"
+  },
+  "Pattern": [
+    {
+      "Event": {
+        "EventType": "HapticContinuous",
+        "Time": 0,
+        "EventDuration": 0.4,
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 1
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticIntensityControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 1
+          },
+          {
+            "Time": 0.05727083333333333,
+            "ParameterValue": 1
+          },
+          {
+            "Time": 0.1408125,
+            "ParameterValue": 1
+          },
+          {
+            "Time": 0.2535833333333333,
+            "ParameterValue": 1
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 1
+          }
+        ]
+      }
+    },
+    {
+      "ParameterCurve": {
+        "ParameterID": "HapticSharpnessControl",
+        "Time": 0,
+        "ParameterCurveControlPoints": [
+          {
+            "Time": 0,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.05727083333333333,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.1408125,
+            "ParameterValue": 0.0033976803607769306
+          },
+          {
+            "Time": 0.2535833333333333,
+            "ParameterValue": 0.3861168610911448
+          },
+          {
+            "Time": 0.4,
+            "ParameterValue": 0.6864851590591836
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "Version": 1,
+  "Metadata": {
+    "Project": "Sample tracks",
+    "Created": "11 December 2026",
+    "Description": "A Hapticlabs Track converted to an AHAP file.\nPROJECT_NAME=Sample tracks\nTRACK_NAME=Single Vibration\nTOTAL_DURATION=0.2\nAUDIO_FILES=[]\nAHAP_FILES=[]"
+  },
+  "Pattern": [
+    {
+      "Event": {
+        "EventType": "HapticContinuous",
+        "Time": 0,
+        "EventDuration": 0.2,
+        "EventParameters": [
+          {
+            "ParameterID": "HapticIntensity",
+            "ParameterValue": 0.6800030518043794
+          },
+          {
+            "ParameterID": "HapticSharpness",
+            "ParameterValue": 0.3852417781920505
+          }
+        ]
+      }
+    }
+  ]
+}
